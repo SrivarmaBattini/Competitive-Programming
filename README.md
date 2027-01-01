@@ -733,6 +733,7 @@ A collection of LeetCode questions to ace the coding and programming skills! - C
 | [0162-find-peak-element](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0287-find-the-duplicate-number) |
 | [0456-132-pattern](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0456-132-pattern) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -987,4 +988,8 @@ A collection of LeetCode questions to ace the coding and programming skills! - C
 | [0197-rising-temperature](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0197-rising-temperature) |
 | [0262-trips-and-users](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0262-trips-and-users) |
 | [0511-game-play-analysis-i](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0511-game-play-analysis-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SrivarmaBattini/Competitive-Programming/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
